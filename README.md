@@ -130,7 +130,7 @@ captured from internal builds
 | Controls | Complete | Completed in c037 |
 | Graphics | 96% | Needs corrections, specially with objects transparency |
 | Gameplay | 99% | Needs extensive testing with late game features |
-| Performance | 98% | Game reaches about 26.4 FPS min on busy scenes. Needs 30 on all occasions |
+| Performance | 85% | Game reaches about 26.4 FPS min on busy scenes. Needs 30 on all occasions |
 | Extras | 88% | FSR and keybind configurator done. Some extra things to ease things up |
 
 <div align="left">
